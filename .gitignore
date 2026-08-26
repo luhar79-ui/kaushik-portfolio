@@ -1,0 +1,6 @@
+node_modules/
+.env
+.env.local
+*.env
+Mongo_DB_u_and_p_.txt
+.vercel
